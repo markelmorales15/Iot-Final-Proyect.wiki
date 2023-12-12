@@ -108,21 +108,21 @@ The **hardware** used for the project is as follows:
 
 ●  Grove Sensors
 
-○  Ambient Humidity and Temperature Sensor
+    ○  Ambient Humidity and Temperature Sensor
 
-○  Light Intensity Sensor
+    ○  Light Intensity Sensor
 
-○  Ultrasonic Sensor
+    ○  Ultrasonic Sensor
 
-○  Buzzer Sensor 
+    ○  Buzzer Sensor 
 
-○  Relay Sensor 
+    ○  Relay Sensor 
 
 The **software** used for the project is as follows:
 
-- Operating System: Raspberry Pi OS
-- External Applications: 
-  - Monitoring and email alert: ThingSpeak
+    - Operating System: Raspberry Pi OS
+    - External Applications: 
+           - Monitoring and email alert: ThingSpeak
 
 
 <a name="_p97y4iesd1gg"></a>
@@ -130,15 +130,15 @@ The **software** used for the project is as follows:
 
 **Operating System (OS) Installation**
 
-First and foremost, having the OS installed is essential.
+   First and foremost, having the OS installed is essential.
 
 **Configuration**
 
-The I2C interface options must be activated.
+   The I2C interface options must be activated.
 
 **Grove Dependencies Installation/Update**
 
-Installation from Source Code
+   Installation from Source Code
 
 
 **git clone https://github.com/Seeed-Studio/grove.py**
@@ -175,23 +175,23 @@ The connections are as follows:
 
 **Grove Sensors:**
 
-- Ultrasonic Sensor connected to port D16
-- Buzzer connected to port D24
-- Ambient Temperature and Humidity Sensor connected to port D5
-- Light Sensor connected to port A0
-- Relay connected to port D18
+     - Ultrasonic Sensor connected to port D16
+     - Buzzer connected to port D24
+     - Ambient Temperature and Humidity Sensor connected to port D5
+     - Light Sensor connected to port A0
+     - Relay connected to port D18
 
 
 <a name="_q10g10ghms03"></a><a name="_596i51wmm0nk"></a>
 ## **Steps to Start the Project Once Everything is Installed**
 
-Version: prueba.py
+  Version: prueba.py
 
 In my case, I navigate to the grove folder. To do this, I open the terminal and execute the script.
 
-**cd grove**
+  **cd grove**
 
-**python prueba.py**
+  **python prueba.py**
 
 
 <a name="_jfaozxm05tfy"></a>
