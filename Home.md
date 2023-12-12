@@ -108,15 +108,15 @@ The **hardware** used for the project is as follows:
 
 ●  Grove Sensors
 
-    ○  Ambient Humidity and Temperature Sensor
+    1. ○  Ambient Humidity and Temperature Sensor
 
-    ○  Light Intensity Sensor
+1.     ○  Light Intensity Sensor
 
-    ○  Ultrasonic Sensor
+1.     ○  Ultrasonic Sensor
 
-    ○  Buzzer Sensor 
+1.     ○  Buzzer Sensor 
 
-    ○  Relay Sensor 
+1.     ○  Relay Sensor 
 
 The **software** used for the project is as follows:
 
