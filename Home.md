@@ -59,7 +59,7 @@ It is designed for all people who want to do sports to have real-time informatio
 
 **Dashboard for the user to monitor the data in real time.**
 
-![](Aspose.Words.33677d41-3ccf-450d-b19f-66c8c0d14f4b.003.png)
+![](![](Aspose.Words.33677d41-3ccf-450d-b19f-66c8c0d14f4b.003.png))
 
 
 
