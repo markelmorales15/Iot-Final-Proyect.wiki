@@ -1,5 +1,9 @@
 
+![Aspose Words 33677d41-3ccf-450d-b19f-66c8c0d14f4b 001](https://github.com/markelmorales15/Iot-Final-Proyect/assets/72606696/e7c05d5e-58b1-401e-952b-f9f9b95e4b29)
+
 # **Bilbao RiverTrail IoT Experience**
+
+![Aspose Words 33677d41-3ccf-450d-b19f-66c8c0d14f4b 002](https://github.com/markelmorales15/Iot-Final-Proyect/assets/72606696/21023712-7f91-4936-b91c-f8df4794ebf0)
 
 **Group 5**
 
@@ -50,7 +54,8 @@
 
 
 
-<a name="_680it9qsq9sp"></a><a name="_478o3nqbn6cu"></a>**Description**
+<a name="_680it9qsq9sp"></a><a name="_478o3nqbn6cu"></a>
+## **Description**
 
 The IoT system we have developed contributes to creating a safer, healthier, and more sustainable (economically, socially, and environmentally) urban environment for sports practice or the promotion of cultural activities in Bilbao. Between the Deusto Bridge and the Pedro Arrupe Bridge.
 
@@ -61,8 +66,8 @@ It is designed for all people who want to do sports to have real-time informatio
 
 **Dashboard for the user to monitor the data in real time.**
 
-![](![](Aspose.Words.33677d41-3ccf-450d-b19f-66c8c0d14f4b.003.png))
 
+![Aspose Words 33677d41-3ccf-450d-b19f-66c8c0d14f4b 003](https://github.com/markelmorales15/Iot-Final-Proyect/assets/72606696/23763d9b-0236-45d2-8ad1-759ced6b16c5)
 
 
 
@@ -88,10 +93,12 @@ It is designed for all people who want to do sports to have real-time informatio
 
 **Email alert to know that it is too hot and you cannot exercise.**
 
-![](Aspose.Words.33677d41-3ccf-450d-b19f-66c8c0d14f4b.004.png)
+![Aspose Words 33677d41-3ccf-450d-b19f-66c8c0d14f4b 004](https://github.com/markelmorales15/Iot-Final-Proyect/assets/72606696/0405cc9b-f212-46e2-b6ce-5f600b3b45ce)
 
-<a name="_41ajzdmrebwk"></a><a name="_2qt66dqbdp"></a>**User Manual**
-**
+
+<a name="_41ajzdmrebwk"></a><a name="_2qt66dqbdp"></a>
+## **User Manual**
+
 
 The **hardware** used for the project is as follows:
 
@@ -118,7 +125,8 @@ The **software** used for the project is as follows:
   - Monitoring and email alert: ThingSpeak
 
 
-<a name="_p97y4iesd1gg"></a>**Step-by-step installation** 
+<a name="_p97y4iesd1gg"></a>
+## **Step-by-step installation** 
 
 **Operating System (OS) Installation**
 
@@ -160,7 +168,8 @@ Run the test script:
 ****
 
 
-<a name="_j0w0qkrrgnid"></a>**Connections**
+<a name="_j0w0qkrrgnid"></a>
+## **Connections**
 
 The connections are as follows:
 
@@ -173,7 +182,8 @@ The connections are as follows:
 - Relay connected to port D18
 
 
-<a name="_q10g10ghms03"></a><a name="_596i51wmm0nk"></a>**Steps to Start the Project Once Everything is Installed**
+<a name="_q10g10ghms03"></a><a name="_596i51wmm0nk"></a>
+## **Steps to Start the Project Once Everything is Installed**
 
 Version: prueba.py
 
@@ -184,13 +194,15 @@ In my case, I navigate to the grove folder. To do this, I open the terminal and 
 **python prueba.py**
 
 
-<a name="_jfaozxm05tfy"></a>**Monitoring**
+<a name="_jfaozxm05tfy"></a>
+## **Monitoring**
 
 To monitor, the user simply needs to log in with the credentials provided on ThingSpeak. Once logged in, they can access and view real-time data.
 
 Additionally, this monitoring system allows users to track and analyze various parameters, fostering a comprehensive understanding of the ongoing data trends. Users can receive instant updates and make informed decisions based on the continuously updated information.
 
-<a name="_k4kt4baxzpsj"></a>**Final Reflection**
+<a name="_k4kt4baxzpsj"></a>
+## **Final Reflection**
 
 We have reached the end of the project, and after having completed all its phases, we have realized that we have learned many things about how to work on a Raspberry Pi project.
 
@@ -222,7 +234,8 @@ As for the overall grade of our project, we believe that it could resemble a gra
 
 
 
-<a name="_r7hpsadh5bkd"></a><a name="_kc83l9mzo3w3"></a>**Bibliography**
+<a name="_r7hpsadh5bkd"></a><a name="_kc83l9mzo3w3"></a>
+## **Bibliography**
 
 <https://thingspeak.com/channels/2362056/private_show>
 
