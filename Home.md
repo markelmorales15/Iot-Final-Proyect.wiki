@@ -108,15 +108,15 @@ The **hardware** used for the project is as follows:
 
 ●  Grove Sensors
 
-    1. ○  Ambient Humidity and Temperature Sensor
+  Ambient Humidity and Temperature Sensor
 
-1.     ○  Light Intensity Sensor
+ Light Intensity Sensor
 
-1.     ○  Ultrasonic Sensor
+ Ultrasonic Sensor
 
-1.     ○  Buzzer Sensor 
+ Buzzer Sensor 
 
-1.     ○  Relay Sensor 
+ Relay Sensor 
 
 The **software** used for the project is as follows:
 
@@ -143,21 +143,21 @@ The **software** used for the project is as follows:
 
 **git clone https://github.com/Seeed-Studio/grove.py**
 
-****	
+______	
 
 Library Installation
 
 
 **sudo pip3 install seeed-python-dht**
 
-****
+_____
 
 Navigate to the 'grove' directory:
 
 
 **cd grove**
 
-****
+_____
 
 Run the test script:
 **
@@ -165,7 +165,7 @@ Run the test script:
 
 **python prueba.py**
 
-****
+____
 
 
 <a name="_j0w0qkrrgnid"></a>
